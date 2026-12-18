@@ -4,9 +4,11 @@ A single-file HTML tool that generates universally compatible WiFi QR codes — 
 
 Scan the QR with any modern phone camera and connect instantly, no password typing needed.
 
-## Demo
+## 🚀 Live Demo
 
-Open `wifi-qr.html` in any browser. That's it.
+Generate a Wi-Fi QR code directly in your browser.
+
+[![Launch Wi-Fi QR Generator](https://img.shields.io/badge/Launch-Wi--Fi%20QR%20Generator-2ea44f?style=for-the-badge&logo=github)](https://emregeylani.github.io/wifi-qr-generator/wifi-qr.html)
 
 ## Compatibility
 
